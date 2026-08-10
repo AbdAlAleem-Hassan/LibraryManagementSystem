@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Library.DAL/Library.DAL.csproj" />
+  <Project Path="Library.Presentation/Library.Presentation.csproj" />
+</Solution>
